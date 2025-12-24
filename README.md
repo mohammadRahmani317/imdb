@@ -92,28 +92,28 @@ and other necessary parameters.
 
 ## Available APIs
 
-1. **/import (POST)**
+1. **/api/import (POST)**
     - **Purpose**: This API imports data from various IMDb files into the database.
     - **Details**: When triggered, this API will process and import data from files such
       as `name.basics.tsv.gz`, `title.basics.tsv.gz`, and others into the database.
 
-2. **/titles/director-writer-alive (GET)**
+2. **/api/titles/director-writer-alive (GET)**
     - **Purpose**: Returns a list of titles where the director and writer are the same person and both are alive.
     - **Details**: This API returns movies or shows where the director and writer are the same and alive.
 
-3. **/titles/by-actors (GET)**
+3. **/api/titles/by-actors (GET)**
     - **Parameters**:
         - `actor1`: Name of the first actor
         - `actor2`: Name of the second actor
     - **Purpose**: Returns a list of titles where both actors appear.
 
-4. **/titles/best-by-genre (GET)**
+4. **/api/titles/best-by-genre (GET)**
     - **Parameters**:
         - `genre`: The genre of the movies/shows
     - **Purpose**: Returns the best movies/shows in the specified genre, sorted by year, average rating, and number of
       votes.
 
-5. **/metrics/requests (GET)**
+5. **/api/metrics/requests (GET)**
     - **Purpose**: Returns the total number of HTTP requests the server has processed.
 
 ---
